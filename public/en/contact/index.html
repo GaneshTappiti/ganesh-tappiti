@@ -354,6 +354,13 @@
 (function () {
   var f = document.getElementById('fm');
   if (!f) return;
+  var msg = document.getElementById('fm-message');
+  var statusBox = f.querySelector('.fm__echec');
+  var q = new URLSearchParams(location.search);
+  var proj = q.get('project');
+  if (proj && msg && !msg.value.trim()) {
+    msg.value = 'Hi Ganesh — I would like to see a walkthrough or demo of ' + proj + '.';
+  }
   function val(id) {
     var e = document.getElementById(id);
     return e && e.value ? e.value.trim() : '';
@@ -367,20 +374,42 @@
     if (!f.reportValidity()) return;
     var needs = [].slice.call(f.querySelectorAll('input[name="besoins"]:checked')).map(labelOf);
     var when = f.querySelector('input[name="delai"]:checked');
-    var body = [
+    var bodyText = [
       'Name: ' + (val('fm-prenom') + ' ' + val('fm-nom')).trim(),
       'Email: ' + val('fm-email'),
       'Phone: ' + (val('fm-tel') ? '+91 ' + val('fm-tel') : '—'),
-      'College / company: ' + val('fm-structure'),
+      'College / company: ' + (val('fm-structure') || '—'),
       'What I need: ' + (needs.length ? needs.join(', ') : '—'),
       'Timeline: ' + (when ? labelOf(when) : '—'),
       '',
       val('fm-message')
-    ];
-    window.location.href =
+    ].join('\n');
+    var mailtoUrl =
       'mailto:ganeshtappitii@gmail.com?subject=' +
       encodeURIComponent('Project enquiry — ' + (val('fm-prenom') || 'hello')) +
-      '&body=' + encodeURIComponent(body.join('\n'));
+      '&body=' + encodeURIComponent(bodyText);
+    if (statusBox) {
+      statusBox.textContent = '';
+      var note = document.createElement('p');
+      note.style.margin = '12px 0 8px';
+      note.textContent = 'Opening your mail app. If nothing popped up, copy your message below or use the contact hub.';
+      var copyBtn = document.createElement('button');
+      copyBtn.type = 'button';
+      copyBtn.className = 'btn btn--ligne btn--sm';
+      copyBtn.textContent = 'Copy formatted message';
+      copyBtn.addEventListener('click', function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(bodyText).then(function () {
+            copyBtn.textContent = 'Copied — send to ganeshtappitii@gmail.com';
+          }, function () {
+            copyBtn.textContent = 'Email ganeshtappitii@gmail.com directly';
+          });
+        }
+      });
+      statusBox.appendChild(note);
+      statusBox.appendChild(copyBtn);
+    }
+    window.location.href = mailtoUrl;
   });
 })();
 </script>
@@ -513,7 +542,7 @@
 <span class="row__n label"><span aria-hidden="true" class="forme forme--sceau forme--lavande cn-metiers__forme"></span>01</span><span class="row__t">Strategy &amp; consulting</span><span class="row__d">Give the idea a clear structure<span class="terr-xp__txt">Positioning, discovery and a prioritised roadmap: what to build, for whom, and what to leave out until the budget allows it.</span></span>
 <span aria-hidden="true" class="row__go"><svg fill="none" viewbox="0 0 16 16"><path d="M1 8h13M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.6"></path></svg></span>
 </a></li>
-<li><a class="row" data-metier="direction" data-reveal="" style="--d:.5s" data-verbe="Stand out" href="/en/services#brand">
+<li><a class="row" data-metier="direction" data-reveal="" style="--d:.05s" data-verbe="Stand out" href="/en/services#brand">
 <span class="row__n label"><span aria-hidden="true" class="forme forme--fleur forme--papaye cn-metiers__forme"></span>02</span><span class="row__t">Brand &amp; creative</span><span class="row__d">Make the brand recognisable<span class="terr-xp__txt">Identity, interface and the guidelines that keep a small team consistent long after the launch post is forgotten.</span></span>
 <span aria-hidden="true" class="row__go"><svg fill="none" viewbox="0 0 16 16"><path d="M1 8h13M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.6"></path></svg></span>
 </a></li>

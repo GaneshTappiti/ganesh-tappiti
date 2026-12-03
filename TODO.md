@@ -74,8 +74,7 @@
 
 ## Next
 
+- [x] Replace the hero poster, loop, and share card with real product showcase media (Clstr, Spark, Clstr Vizag, E-Cell REC)
 - [ ] Add personal portrait when available
-- [ ] Record a short showreel to replace the hero poster
-- [ ] Record a short showreel to replace the hero poster
 - [ ] Decide whether the contact form should post to a form service instead of `mailto:`
 - [ ] Add a `sitemap.xml` and `robots.txt` once the site has a domain
