@@ -2,22 +2,54 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ganeshtappiti.ganeshtappitii.workers.dev/en</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://ganeshtappiti.ganeshtappitii.workers.dev/en/about</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://ganeshtappiti.ganeshtappitii.workers.dev/en/work</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://ganeshtappiti.ganeshtappitii.workers.dev/en/work/clstr-vizag</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://ganeshtappiti.ganeshtappitii.workers.dev/en/work/clstr</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://ganeshtappiti.ganeshtappitii.workers.dev/en/work/ecell-rec</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://ganeshtappiti.ganeshtappitii.workers.dev/en/work/spark</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://ganeshtappiti.ganeshtappitii.workers.dev/en/journal</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://ganeshtappiti.ganeshtappitii.workers.dev/en/journal/thirty-three-campuses-in-student-verification</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://ganeshtappiti.ganeshtappitii.workers.dev/en/journal/replacing-fest-spreadsheets-with-offline-qr-check-in</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://ganeshtappiti.ganeshtappitii.workers.dev/en/journal/design-system-student-club-can-run</loc>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://ganeshtappiti.ganeshtappitii.workers.dev/en/services</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://ganeshtappiti.ganeshtappitii.workers.dev/en/contact</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
 </urlset>

@@ -6,6 +6,7 @@
   "description": "Portfolio of Ganesh Tappiti — product designer and full-stack engineer.",
   "scripts": {
     "dev": "node server.mjs",
-    "start": "node server.mjs"
+    "start": "node server.mjs",
+    "build:content": "node scripts/build-content.mjs"
   }
 }

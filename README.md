@@ -10,7 +10,10 @@ The front end is a static recreation of the Bitwip English site: same layout, ty
 | --- | --- | --- |
 | `/en` | `public/en/index.html` | Hero, manifesto, four service accordions, three live products (Clstr, Spark, Clstr Vizag), recognition, where I work, builder's log, FAQ |
 | `/en/about` | `public/en/about/index.html` | Story, timeline, values, experience, skills and stats, working-from-Vizag, FAQ |
-| `/en/work` | `public/en/work/index.html` | Project grid with type / service / place filters, FAQ |
+| `/en/work` | `public/en/work/index.html` | Project grid with type / service / place filters, case study links, FAQ |
+| `/en/work/<slug>` | `public/en/work/<slug>/index.html` | Generated case studies from `content/cases/*.md` |
+| `/en/journal` | `public/en/journal/index.html` | Builder's log archive with topic filters |
+| `/en/journal/<slug>` | `public/en/journal/<slug>/index.html` | Generated blog posts from `content/blog/*.md` |
 | `/en/services` | `public/en/services/index.html` | Four chapters — strategy & consulting, brand & creative, web & digital, campaigns & media — plus method and FAQ |
 | `/en/contact` | `public/en/contact/index.html` | Contact form, four working locations, service shortcuts, FAQ |
 
@@ -19,6 +22,7 @@ The front end is a static recreation of the Bitwip English site: same layout, ty
 ## Run
 
 ```bash
+npm run build:content
 npm run dev
 ```
 
