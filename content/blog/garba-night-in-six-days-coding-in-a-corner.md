@@ -5,7 +5,7 @@ category: Product
 date: 2026-11-08
 readTime: 4 min read
 image: /assets/img/cms/journal/garba-night-six-days.webp
-imageAlt: Clstr Vizag Garba Night poster for October 17, 2026 at Reagan Function Hall in Visakhapatnam
+imageAlt: Ganesh Tappiti and the Clstr core crew with students at the Vizag Garba Night hall
 liveUrl: https://vizag.clstr.in
 liveLabel: Explore vizag.clstr.in
 excerpt: Six days before our first Vizag event, our original plan collapsed with no venue left. We pivoted to a Garba night, sold 100 tickets in three days via reels, and ended up debugging Clstr in a corner while 150 students danced.
