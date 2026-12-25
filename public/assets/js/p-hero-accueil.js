@@ -180,7 +180,7 @@ opacity: n(B((montee(p) - .08) / (tel.matches ? .06 : .25))) })],
 ...plaques.map((el) => [el, MONTEE, (p) => ({ transform: cadre(montee(p)) })]),
 [cadreTitre, [0, .14, .2, .26, .32, .38, .44, .5], (p) => { const t = S(B((p - .14) / .36)); return { transform: `translateY(${n(-sortie * t)}px)`, opacity: n(B(3 * (1 - t))) }; }],
 [fuseaux, [0, .06, .12, .18], (p) => { const t = S(B(p / .18)); return { transform: `translateY(${n(.05 * H * t)}px)`, opacity: n(1 - t) }; }],
-[voile, [.42, .52, .62], (p) => ({ opacity: n(.56 * S(B((p - .42) / .2))) })],
+[voile, [.34, .46, .58], (p) => ({ opacity: n(.84 * S(B((p - .34) / .24))) })],
 ...mots.map((el, i) => {
 const d = .58 + .3 * i / mots.length;
 return [el, [d, d + .04, d + .08], (p) => { const t = S(B((p - d) / .08)); return { transform: `translateY(${n(45 * (1 - t))}%)`, opacity: n(t) }; }];
