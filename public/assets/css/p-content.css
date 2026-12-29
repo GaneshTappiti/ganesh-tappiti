@@ -110,6 +110,8 @@
 }
 .art-prose {
   max-width: 68ch;
+  min-width: 0;
+  overflow-wrap: break-word;
 }
 .art-prose pre {
   margin-top: 1.3em;
@@ -118,6 +120,7 @@
   background: #141616;
   color: #f4efe7;
   overflow-x: auto;
+  max-width: 100%;
   font-size: 0.9rem;
   line-height: 1.55;
 }
@@ -130,6 +133,8 @@
   border-radius: 5px;
   background: rgba(18, 18, 18, 0.08);
   color: var(--txt);
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 .art-nav {
   margin-top: clamp(44px, 5vw, 72px);

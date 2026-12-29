@@ -184,7 +184,7 @@ const PERSON_LD = `{
 function sharedHead({ title, description, canonicalPath, extraCss = [], extraLdJson = '', ogType = 'website' }) {
   const canonical = `${SITE_ORIGIN}${canonicalPath}`;
   const cssLinks = [
-    '/assets/css/bitwip.css?v=b605de9a',
+    '/assets/css/bitwip.css?v=b605de9b',
     ...extraCss,
     '/assets/css/p-variantes.css?v=b605de98',
     '/assets/css/p-variantes-lot4.css?v=b605de98',
@@ -473,7 +473,7 @@ function buildJournalIndex(posts) {
       '/assets/css/p-realisations.css?v=b605de98',
       '/assets/css/p-journal.css?v=b605de98',
       '/assets/css/p-variantes-rea.css?v=b605de98',
-      '/assets/css/p-content.css?v=1',
+      '/assets/css/p-content.css?v=2',
     ],
   });
 
@@ -559,7 +559,7 @@ function buildBlogPost(post, idx, posts) {
     title: `${post.title} — Ganesh Tappiti`,
     description: post.excerpt,
     canonicalPath: `/en/journal/${post.slug}`,
-    extraCss: ['/assets/css/p-content.css?v=1'],
+    extraCss: ['/assets/css/p-content.css?v=2'],
     extraLdJson: articleLd,
     ogType: 'article',
   });
@@ -649,7 +649,7 @@ function buildCaseStudy(cs, idx, cases) {
     title: `${cs.title} Case Study — Ganesh Tappiti`,
     description: cs.summary,
     canonicalPath: `/en/work/${cs.slug}`,
-    extraCss: ['/assets/css/p-content.css?v=1'],
+    extraCss: ['/assets/css/p-content.css?v=2'],
     extraLdJson: workLd,
   });
 

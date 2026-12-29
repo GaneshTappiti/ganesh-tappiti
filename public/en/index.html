@@ -38,7 +38,7 @@
 <link as="font" crossorigin="" href="/assets/fonts/CabinetGrotesk-700.woff2" rel="preload" type="font/woff2"/>
 <link as="font" crossorigin="" href="/assets/fonts/ClashDisplay-600.woff2" rel="preload" type="font/woff2"/>
 <style>@font-face{font-family:"Cabinet Grotesk";src:url("/assets/fonts/CabinetGrotesk-300.woff2") format("woff2");font-weight:300;font-style:normal;font-display:swap}@font-face{font-family:"Cabinet Grotesk";src:url("/assets/fonts/CabinetGrotesk-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}@font-face{font-family:"Cabinet Grotesk";src:url("/assets/fonts/CabinetGrotesk-500.woff2") format("woff2");font-weight:500;font-style:normal;font-display:swap}@font-face{font-family:"Cabinet Grotesk";src:url("/assets/fonts/CabinetGrotesk-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}@font-face{font-family:"Cabinet Grotesk";src:url("/assets/fonts/CabinetGrotesk-800.woff2") format("woff2");font-weight:800;font-style:normal;font-display:swap}@font-face{font-family:"Cabinet Grotesk";src:url("/assets/fonts/CabinetGrotesk-900.woff2") format("woff2");font-weight:900;font-style:normal;font-display:block}@font-face{font-family:"Clash Display";src:url("/assets/fonts/ClashDisplay-600.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap}@font-face{font-family:"Baila";src:url("/assets/fonts/Baila-Regular.woff2") format("woff2"),url("/assets/fonts/Baila-Regular.otf") format("opentype");font-weight:400;font-style:normal;font-display:swap}</style>
-<link href="/assets/css/bitwip.css?v=b605de9a" rel="stylesheet"/>
+<link href="/assets/css/bitwip.css?v=b605de9b" rel="stylesheet"/>
 <link href="/assets/css/p-hero-accueil.css?v=b605de98" rel="stylesheet"/>
 <link href="/assets/css/p-variantes.css?v=b605de9a" rel="stylesheet"/>
 <link href="/assets/css/p-variantes-lot4.css?v=b605de98" rel="stylesheet"/>
@@ -427,6 +427,11 @@
 </div>
 </article>
 </div>
+<div class="piste__ctrl">
+<button aria-label="Previous project" class="piste__ctrl-btn" data-piste-go="-1" type="button"><svg aria-hidden="true" fill="none" viewbox="0 0 16 16"><path d="M15 8H2M7 3L2 8l5 5" stroke="currentColor" stroke-width="1.6"></path></svg></button>
+<button aria-label="Next project" class="piste__ctrl-btn" data-piste-go="1" type="button"><svg aria-hidden="true" fill="none" viewbox="0 0 16 16"><path d="M1 8h13M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.6"></path></svg></button>
+</div>
+<script>(function(){var r=document.querySelector('#realisations [data-piste-rail]'),c=r&&r.querySelector('.piste__cartes');if(!c)return;r.addEventListener('click',function(e){var b=e.target.closest('[data-piste-go]');if(!b)return;var d=Number(b.getAttribute('data-piste-go'))||1;var card=c.querySelector('.qr, .qr-chiffre');var step=(card?card.getBoundingClientRect().width+24:340)*d;c.scrollBy({left:step,behavior:'smooth'})})})()</script>
 </div>
 <div aria-hidden="true" class="piste__barre"><i data-piste-barre=""></i></div>
 </div>
