@@ -49,8 +49,12 @@ function parseFrontmatter(raw) {
 }
 
 function renderInline(text) {
-  let out = escapeHtml(text);
-  out = out.replace(/`([^`]+)`/g, '<code>$1</code>');
+  const codeSpans = [];
+  let out = escapeHtml(text).replace(/`([^`]+)`/g, (_, code) => {
+    const token = `\u0000CODE${codeSpans.length}\u0000`;
+    codeSpans.push(`<code>${code}</code>`);
+    return token;
+  });
   out = out.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
   out = out.replace(/\*([^*]+)\*/g, '<em>$1</em>');
   out = out.replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, label, href) => {
@@ -59,7 +63,7 @@ function renderInline(text) {
     const sr = isExt ? '<span class="sr-only"> (opens in a new tab)</span>' : '';
     return `<a href="${escapeHtml(href)}"${attrs}>${label}${sr}</a>`;
   });
-  return out;
+  return out.replace(/\u0000CODE(\d+)\u0000/g, (_, i) => codeSpans[Number(i)]);
 }
 
 function renderMarkdown(md) {
@@ -180,7 +184,7 @@ const PERSON_LD = `{
 function sharedHead({ title, description, canonicalPath, extraCss = [], extraLdJson = '', ogType = 'website' }) {
   const canonical = `${SITE_ORIGIN}${canonicalPath}`;
   const cssLinks = [
-    '/assets/css/bitwip.css?v=b605de98',
+    '/assets/css/bitwip.css?v=b605de9a',
     ...extraCss,
     '/assets/css/p-variantes.css?v=b605de98',
     '/assets/css/p-variantes-lot4.css?v=b605de98',
@@ -215,7 +219,7 @@ function sharedHead({ title, description, canonicalPath, extraCss = [], extraLdJ
 <meta content="${SITE_ORIGIN}/assets/img/partage/ganesh-share.jpg" name="twitter:image"/>
 <link href="/assets/img/marque/favicon-ganesh.png" rel="icon" type="image/png"/>
 <link as="font" crossorigin="" href="/assets/fonts/CabinetGrotesk-900.woff2" rel="preload" type="font/woff2"/>
-<link as="script" href="/assets/js/bitwip.js?v=b605de98" rel="preload"/>
+<link as="script" href="/assets/js/bitwip.js?v=b605de9a" rel="preload"/>
 <link as="font" crossorigin="" href="/assets/fonts/CabinetGrotesk-400.woff2" rel="preload" type="font/woff2"/>
 <link as="font" crossorigin="" href="/assets/fonts/CabinetGrotesk-500.woff2" rel="preload" type="font/woff2"/>
 <link as="font" crossorigin="" href="/assets/fonts/CabinetGrotesk-700.woff2" rel="preload" type="font/woff2"/>
@@ -409,7 +413,7 @@ function sharedChrome(activeSection = '') {
 </div>
 </footer>
 </div></div>
-<script defer="" src="/assets/js/bitwip.js?v=b605de98"></script>
+<script defer="" src="/assets/js/bitwip.js?v=b605de9a"></script>
 <script defer="" src="/assets/js/p-variantes.js?v=b605de98"></script>`;
 
   return { header, footer };

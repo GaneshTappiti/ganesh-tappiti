@@ -11,9 +11,9 @@ liveUrl: https://vizag.clstr.in
 liveLabel: Visit vizag.clstr.in
 image: /assets/img/cms/projets/clstr-vizag.webp
 imageAlt: Clstr Vizag cross-college community website on laptop
-summary: Turning 33+ isolated engineering and degree colleges in Visakhapatnam into one connected student city through Guilds, Circles, and campus captains.
+summary: Turning 21+ isolated engineering and degree colleges in Visakhapatnam into one connected student city through Guilds, Circles, and campus captains.
 metrics:
-  - 33+ Visakhapatnam campuses connected
+  - 21+ Visakhapatnam verified colleges connected
   - Skill-based Guilds & interest Circles across colleges
   - Campus captain programme running on the ground
   - SSR-optimized directory & ambassador portal
@@ -37,4 +37,4 @@ Most Indian Tier-2 cities have strong individual talent scattered across dozens 
 
 ## Outcome
 
-Live at [vizag.clstr.in](https://vizag.clstr.in) as the hyper-local ground layer powering Clstr's 33+ campus footprint in Visakhapatnam.
+Live at [vizag.clstr.in](https://vizag.clstr.in) as the hyper-local ground layer powering Clstr's 21+ verified college footprint in Visakhapatnam.

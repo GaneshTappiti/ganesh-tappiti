@@ -11,11 +11,11 @@ liveUrl: https://clstr.in
 liveLabel: Visit clstr.in
 image: /assets/img/cms/projets/clstr-campus-os.webp
 imageAlt: Clstr campus social network interface on laptop
-summary: Turning scattered campus WhatsApp groups into India's verified cross-college student network across 33+ campuses and 1,200+ students.
+summary: Turning scattered campus WhatsApp groups into India's verified cross-college student network across 21+ verified colleges and 900+ registered users.
 metrics:
-  - 33+ campuses live across Visakhapatnam
-  - 1,200+ verified students on the network
-  - 4,500+ colleges mapped in the pipeline
+  - 21+ verified colleges across Visakhapatnam
+  - 900+ registered users on the network
+  - 85% mobile traffic across campus builds
   - Top 10 Vizag startups at CIC I³ Conclave (50+ teams)
 ---
 
@@ -40,4 +40,4 @@ Existing campus apps tried open, anonymous feeds. They spiked for two weeks and 
 
 ## Outcome
 
-Started as a single-campus pilot in January 2026 and expanded into a live network across **33+ campuses** and **1,200+ students** in Visakhapatnam, with **4,500+ colleges** mapped in the pipeline. Clstr placed in the **Top 10 Vizag startups** at the CIC I³ Conclave at Andhra University against 50+ competing teams.
+Started as a single-campus pilot in January 2026 and expanded into a live network across **21+ verified colleges** and **900+ registered users** in Visakhapatnam. Clstr placed in the **Top 10 Vizag startups** at the CIC I³ Conclave at Andhra University against 50+ competing teams.
